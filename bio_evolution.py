@@ -120,6 +120,7 @@ class BioEvolutionStudio:
         self.btn_pause = tk.Button(ctrl, text="Pause", command=self.toggle_run, bg=CARD, fg=FG, relief="flat", padx=10, pady=3)
         self.btn_pause.pack(side="left", padx=4)
         tk.Button(ctrl, text="Replay Rise", command=self.replay_stage, bg=CARD, fg=ACCENT, relief="flat", padx=10, pady=3).pack(side="left", padx=4)
+        tk.Button(ctrl, text="Protein 3D ↗", command=self.open_protein_project, bg=CARD, fg="#34d399", relief="flat", padx=10, pady=3).pack(side="left", padx=4)
 
         nav = tk.Frame(self.root, bg=BG)
         nav.pack(fill="x", padx=18, pady=4)
@@ -158,6 +159,10 @@ class BioEvolutionStudio:
     def toggle_run(self):
         self.running = not self.running
         self.btn_pause.config(text="Resume" if not self.running else "Pause")
+
+    def open_protein_project(self):
+        p3d = r"C:\Users\samka\Documents\Protein Evolution\protein_evolution_3d.py"
+        subprocess.Popen(["python", p3d], cwd=r"C:\Users\samka\Documents\Protein Evolution")
 
     def replay_stage(self):
         self.set_stage(self.stage_idx)
