@@ -1,0 +1,37 @@
+﻿# Kamali Bio-Evolution Studio
+
+An interactive Python & Tkinter simulation tracing biological evolution from prebiotic protocells and LUCA to *Homo sapiens*, featuring bilingual (English/Persian) scientific telemetry, atmospheric oxygen modeling, Windows speech synthesis narration, and a personalized bipedal standing-human finale.
+
+## Features
+- **8 Evolutionary Eras**: Protocells & LUCA, Prokaryotes & Great Oxidation, Endosymbiosis, Multicellularity, Cambrian & Vertebrates, Mammals & Primates, Bipedal Hominins, and *Homo sapiens*.
+- **Interactive Canvas & Telemetry**: Real-time ATP yield, genome size, atmospheric O2 history chart, and clickable cellular agents.
+- **Voiceover Narration**: Built-in single-channel Windows speech synthesis for each evolutionary stage.
+- **Standalone Launcher**: Includes KamaliBioEvolutionStudio.pyw with embedded portrait assets and custom DNA double-helix .ico badge.
+
+## Quick Start
+`ash
+pip install -r requirements.txt
+python bio_evolution.py
+`
+"@ | Set-Content -Encoding UTF8 README.md
+
+"pillow" | Set-Content -Encoding UTF8 requirements.txt
+git init
+git add bio_evolution.py KamaliBioEvolutionStudio.pyw sam.png evolution_icon.ico README.md requirements.txt .gitignore
+git commit -m "Initial commit: Kamali Bio-Evolution Studio"
+git branch -M main
+git remote add origin YOUR_REPO_URL
+git push -u origin main
+cd C:\Users\samka\BioEvolution
+
+@"
+build/
+dist/
+*.spec
+__pycache__/
+patch.py
+prep_exe.py
+make_bundle.py
+make_trusted_app.py
+make_icon.py
+*.bak
